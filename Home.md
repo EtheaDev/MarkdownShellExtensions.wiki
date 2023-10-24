@@ -11,9 +11,9 @@
 ## Index
 
 - [Features](Features)
-- [Integration with MarkDown Help Viewer](Integration-with-MarkDown-Help-Viewer)
+- [Setup using the Installer](Setup-using-the-Installer)
 - [Manual Build and Installation](Manual-Build-and-Installation)
+- [Integration with MarkDown Help Viewer](Integration-with-MarkDown-Help-Viewer)
 - [Markdown Text Editor](Markdown-Text-Editor)
 - [Preview Panel in action](Preview-Panel-in-action)
 - [Release Notes](Release-Notes)
-- [Setup using the Installer](Setup-using-the-Installer)
