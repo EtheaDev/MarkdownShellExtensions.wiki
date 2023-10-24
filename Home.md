@@ -10,6 +10,10 @@
 
 ## Index
 
-
-
-[1]: https://github.com/EtheaDev/MarkdownHelpViewer/releases/latest/download/MarkDownHelpViewerSetup.exe
+- [Features](Features)
+- [Integration with MarkDown Help Viewer](Integration-with-MarkDown-Help-Viewer)
+- [Manual Build and Installation](Manual-Build-and-Installation)
+- [Markdown Text Editor](Markdown-Text-Editor)
+- [Preview Panel in action](Preview-Panel-in-action)
+- [Release Notes](Release-Notes)
+- [Setup using the Installer](Setup-using-the-Installer)
