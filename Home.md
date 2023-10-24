@@ -1,4 +1,4 @@
-﻿# Markdown Editor and Shell Extensions
+﻿# MarkDown Editor and Shell Extensions
 
 **Latest Version 2.0.0 - 22 Oct 2023**
 
