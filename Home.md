@@ -1,6 +1,6 @@
 ﻿# MarkDown Editor and Shell Extensions
 
-**Latest Version 2.2.3 - 09 May 2024**
+**Latest Version 2.3.0
 
 **A collection of tools for markdown files, to edit and view content:**
 
