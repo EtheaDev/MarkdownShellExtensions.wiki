@@ -1,6 +1,6 @@
 # Manual Build and Installation (only for Delphi developers)
 
-If you have Delphi 10.4 Sydney or Delphi 11.3 Alexandria or Delphi 12.1 Athens, you can manually build the projects inside:
+If you have Delphi Delphi 12 Athens, you can manually build the projects inside:
 
 Source\MDShellExtensionsGroup.groupproj
 
