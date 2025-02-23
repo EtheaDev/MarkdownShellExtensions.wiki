@@ -9,7 +9,7 @@
 
 ## Index
 
-- [Features]([[Features]])
+- [Features](Features)
 - [Setup using the Installer](Setup-using-the-Installer)
 - [Manual Build and Installation](Manual-Build-and-Installation)
 - [Integration with MarkDown Help Viewer](Integration-with-MarkDown-Help-Viewer)
